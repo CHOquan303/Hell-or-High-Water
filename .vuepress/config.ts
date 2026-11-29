@@ -5,7 +5,7 @@ import footer from "./footer";
 import extraSideBar from "./extraSideBar";
 
 const author = "万佑曦";
-const domain = "https://放网站的地址";
+const domain = "https://github.com/CHOquan303/Hell-or-High-Water";
 const tags = ["程序员", "编程", "计算机"];
 
 export default defineConfig({
@@ -122,7 +122,7 @@ export default defineConfig({
 
     // GitHub 仓库位置
     repo: "CHOquan303/Hell-or-High-Water",
-    docsBranch: "master",
+    docsBranch: "main",
 
     // 编辑链接
     editLinks: true,

@@ -4,14 +4,14 @@
     <slot name="top"/>
       <div class="page-side-toolbar">
           <div v-for="(item, index) in list" :key="index" class="option-box" @mouseover="showToc($event)" @mouseout="hideToc($event)">
-              <img class="nozoom" :src="item.icon" width="24px" />
+              <img class="nozoom" :src="$withBase(item.icon)" width="24px" />
               <span class="show-txt" v-html="item.title" />
               <div class="toc-container">
                   <div class="pos-box">
                       <div class="icon-arrow"></div>
                       <div class="scroll-box" style="text-align:center">
                           <span v-html="item.popoverTitle"></span>
-                          <img :src="item.popoverUrl" height="180px" style="margin:10px;" />
+                          <img :src="$withBase(item.popoverUrl)" height="180px" style="margin:10px;" />
                           <span v-html="item.popoverDesc"></span>
                       </div>
                   </div>

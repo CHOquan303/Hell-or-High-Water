@@ -9,6 +9,8 @@ permalink: /
 > 作者：[占位符](https://)
 >
 > 本站地址：[[https://github.com/CHOquan303/Hell-or-High-Water]](https://github.com/CHOquan303/Hell-or-High-Water)
+>
+> “This web has not finished yet. Bug is not revealed. And it circulates through errors. It is an infinity loop!”
 
 ## 本站内容
 
