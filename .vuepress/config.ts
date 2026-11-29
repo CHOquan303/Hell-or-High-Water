@@ -5,7 +5,7 @@ import footer from "./footer";
 import extraSideBar from "./extraSideBar";
 
 const author = "万佑曦";
-const domain = "https://codefather.cn";
+const domain = "https://放网站的地址";
 const tags = ["程序员", "编程", "计算机"];
 
 export default defineConfig({
@@ -121,7 +121,7 @@ export default defineConfig({
     lastUpdated: "最近更新",
 
     // GitHub 仓库位置
-    repo: "liyupi/codefather",
+    repo: "CHOquan303/Hell-or-High-Water",
     docsBranch: "master",
 
     // 编辑链接

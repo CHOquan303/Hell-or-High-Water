@@ -3,30 +3,30 @@
  */
 export default {
   friendLinks: [
-    {
-      label: "站长 - 程序员鱼皮",
-      // icon: "/icon/user.svg",
-      href: "https://yuyuanweb.feishu.cn/wiki/Abldw5WkjidySxkKxU2cQdAtnah",
-    },
-    {
-      label: "鱼鸢网络",
-      href: "https://yuyuanweb.com/",
-    },
-    {
-      label: "老鱼简历",
-      href: "https://www.laoyujianli.com/",
-    },
-    {
-      label: "鱼聪明 AI",
-      href: "https://www.yucongming.com/",
-    },
-    {
-      label: "编程学习圈",
-      href: "https://yuyuanweb.feishu.cn/wiki/VC1qwmX9diCBK3kidyec74vFnde",
-    },
+    // {
+    //   label: "站长 - 万佑曦",
+    //   // icon: "/icon/user.svg",
+    //   href: "https://github.com/CHOquan303",
+    // },
+    // {
+    //   label: "占位符",
+    //   href: "https://占位符/",
+    // },
+    // {
+    //   label: "占位符",
+    //   href: "https://占位符/",
+    // },
+    // {
+    //   label: "占位符",
+    //   href: "占位符",
+    // },
+    // {
+    //   label: "占位符",
+    //   href: "占位符",
+    // },
   ],
-  copyright: {
-    href: "https://beian.miit.gov.cn/",
-    name: "沪ICP备19026706号-6",
-  },
+  // copyright: {
+  //   href: "https://beian.miit.gov.cn/",
+  //   name: "我说不用备案吧（心虚）",
+  // },
 };
