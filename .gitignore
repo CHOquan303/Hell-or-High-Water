@@ -123,3 +123,9 @@ dist
 .pnp.*
 
 /.vuepress/dist/
+.vuepress/config.bundled_*.mjs
+
+# 本地开发文档（不进仓库）
+CLAUDE.md
+开发01.md
+开发02.md
