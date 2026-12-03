@@ -13,7 +13,7 @@
               <PageNav v-bind="{ sidebarItems }" />
           </div>
 
-          <div class="toc-container-sidebar" ref="tocc">
+          <div v-if="pageSidebarItems[0].children.length" class="toc-container-sidebar" ref="tocc">
               <div class="pos-box">
                   <div class="icon-arrow"></div>
                   <div class="scroll-box" style="max-height:86vh">
