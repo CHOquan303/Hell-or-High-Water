@@ -14,7 +14,7 @@ export default [
     title: "开发交流群",
     icon: "/icon/qq.png",
     popoverTitle:
-      '<span style="font-size:0.8rem;font-weight:bold;">扫码添加 <span style="color:red;">该网站开发交流群</span>，救救孩子吧写文章写代码快崩溃了</span>',
+      '<span style="font-size:0.8rem;font-weight:bold;">扫码添加 <span style="color:#A13A44;">该网站开发交流群</span>，救救孩子吧写文章写代码快崩溃了</span>',
     popoverUrl:
       "/qrcode-codenavhelper.png",
   },
@@ -22,7 +22,7 @@ export default [
     title: "下资料",
     icon: "/icon/xiazai.png",
     popoverTitle:
-      '<span style="font-size:0.8rem;font-weight:bold;">扫码添加 <span style="color:red;">资源汇总群</span>，资料都在群文件里</span>',
+      '<span style="font-size:0.8rem;font-weight:bold;">扫码添加 <span style="color:#A13A44;">资源汇总群</span>，资料都在群文件里</span>',
     popoverUrl:
       "/qrcode-mpcoder_downlowd.jpg",
   },

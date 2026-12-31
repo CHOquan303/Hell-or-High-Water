@@ -109,25 +109,26 @@ a.toc-sidebar-link
   font-size 0.9rem
   font-weight 400
   display inline-block
-  color $textColor
-  //border-left 0.25rem solid transparent
-  //padding 0.35rem 1rem 0.35rem 1.25rem
-  line-height 1
+  color $textSecondary
+  line-height 1.4
   width: 100%
   box-sizing: border-box
+  padding 0.25rem 0 0.25rem 0.6rem
+  border-left 2px solid transparent
   &:hover
-    color $accentColor
+    color $roseBrown
   &.active
     font-weight 600
-    color $accentColor
-    border-left-color $accentColor
+    color $roseBrown
+    border-left-color $rose
   .toc-sidebar-sub-headers &
     padding-top 0.25rem
     padding-bottom 0.25rem
-    border-left none
-    font-weight 300
+    border-left 2px solid transparent
+    font-weight 400
     &.active
       font-weight 500
+      border-left-color $rose
 .toc-sidebar-depth-4
   list-style-type: none;
   margin-left 0.8rem

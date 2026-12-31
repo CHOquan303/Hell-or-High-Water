@@ -1,0 +1,243 @@
+// ===== 滚水地狱 · 全局配色补充 =====
+// 说明：规则统一限定在 .theme-container（普通内容页）内，欢迎页 / 作者页使用 Welcome 布局，不受影响。
+// 基础变量与默认主题变量覆盖见 palette.styl。
+
+// ---------- 纸面背景 + 噪点 ----------
+html, body
+  background-color $beige
+
+body
+  color $ink
+  background-image url($paper-noise)
+  background-repeat repeat
+  background-size 160px 160px
+
+::selection
+  background-color rgba(194, 138, 147, 0.35)
+  color $ink
+
+.theme-container
+  color $ink
+  background-color transparent
+
+  // ---------- 链接 ----------
+  a
+    color $roseBrown
+
+  // ---------- 正文区域 ----------
+  .theme-default-content
+    color $ink
+
+    h1, h2, h3, h4, h5, h6
+      color $ink
+
+    h2
+      border-bottom-color $sand
+
+    a
+      color $roseBrown
+      &:hover
+        color darken($roseBrown, 12%)
+
+    hr
+      border-top 1px solid $sand
+
+    blockquote
+      color $textSecondary
+      border-left 3px solid $rose
+      background-color rgba(223, 208, 181, 0.25)
+      border-radius 0 4px 4px 0
+      padding 0.5rem 1rem
+
+    // 行内代码：暖沙底 + 深棕字
+    code
+      color #6B4E3D
+      background-color #F1E8D6
+      border-radius 4px
+
+    // 代码块：暖黑底 + 暖白字
+    pre
+      background-color $codeBgColor
+      border-radius 6px
+      code
+        color $codeText
+        background-color transparent
+
+    // 表格
+    table
+      th, td
+        border-color $sand
+      th
+        background-color #F4EBD9
+        color $ink
+      tr
+        border-top-color $sand
+        &:nth-child(2n)
+          background-color $zebra
+
+    // 徽章（Badge 组件使用 $badgeTipColor 等变量，这里只统一文字色与圆角）
+    .badge
+      color #FFFDF8
+      border-radius 3px
+
+    // 提示容器 tip / warning / danger
+    .custom-block
+      border-radius 4px
+      &.tip
+        background-color rgba(46, 125, 116, 0.09)
+        border-color $tipColor
+        color $ink
+        .custom-block-title
+          color $tipColor
+        a
+          color $roseBrown
+      &.warning
+        background-color rgba(154, 106, 27, 0.10)
+        border-color $warningColor
+        color $ink
+        .custom-block-title
+          color $warningColor
+        a
+          color $roseBrown
+      &.danger
+        background-color rgba(161, 58, 68, 0.09)
+        border-color $dangerColor
+        color $ink
+        .custom-block-title
+          color $dangerColor
+        a
+          color $roseBrown
+      &.details
+        background-color #F4EBD9
+
+  // ---------- 代码高亮（覆盖 prism-tomorrow 的冷色 token，改为暖色系） ----------
+  div[class*="language-"],
+  .theme-default-content pre
+    background-color $codeBgColor
+    code
+      color $codeText
+      background-color transparent
+
+  div[class*="language-"]
+    &::before
+      color rgba(232, 223, 210, 0.45)
+    .line-numbers-wrapper
+      color rgba(232, 223, 210, 0.32)
+      border-right-color rgba(232, 223, 210, 0.08)
+    .highlight-lines .highlighted
+      background-color rgba(194, 138, 147, 0.16)
+    .token.comment,
+    .token.prolog,
+    .token.doctype,
+    .token.cdata
+      color #9C8A76
+    .token.punctuation
+      color #C9B9A6
+    .token.namespace
+      opacity 0.8
+    .token.property,
+    .token.tag,
+    .token.constant,
+    .token.symbol,
+    .token.deleted
+      color #D9A0A8
+    .token.boolean,
+    .token.number
+      color #E0A36B
+    .token.selector,
+    .token.attr-name,
+    .token.string,
+    .token.char,
+    .token.builtin,
+    .token.inserted
+      color #D8C08A
+    .token.operator,
+    .token.entity,
+    .token.url,
+    .language-css .token.string,
+    .style .token.string
+      color #C9B9A6
+    .token.atrule,
+    .token.attr-value,
+    .token.keyword
+      color #E3A0A8
+    .token.function,
+    .token.class-name
+      color #E6C07B
+    .token.regex,
+    .token.important,
+    .token.variable
+      color #D89A7A
+
+  // ---------- 左侧浮层侧栏 ----------
+  .sidebar
+    background-color $cream
+    border-right 1px solid $sand
+
+    a.sidebar-link
+      color $ink
+      &:hover
+        color $roseBrown
+      &.active
+        color $roseBrown
+        border-left-color $rose
+
+    .sidebar-heading
+      color $textSecondary
+      border-bottom-color $sand
+
+    .sidebar-sub-headers a.sidebar-link
+      &.active
+        border-left-color $rose
+
+    .nav-links
+      border-bottom-color $sand
+
+  // ---------- 侧栏遮罩：棕色调半透明，不用冷灰 ----------
+  .sidebar-mask
+    background-color rgba(51, 44, 40, 0.45)
+
+  // ---------- 顶部搜索框（覆盖 @vuepress/plugin-search 的默认样式） ----------
+  .navbar
+    .search-box
+      input
+        background-color $cream
+        border-color $sand
+        color $ink
+        background-image url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='13'%3E%3Cg stroke-width='2' stroke='%239A8871' fill='none'%3E%3Cpath d='M11.29 11.71l-4-4'/%3E%3Ccircle cx='5' cy='5' r='4'/%3E%3C/g%3E%3C/svg%3E")
+        background-size 1rem
+        background-position 0.6rem 0.5rem
+        background-repeat no-repeat
+        &::placeholder
+          color #9A8871
+        &:focus
+          border-color $roseBrown
+
+      .suggestions
+        background-color $cream
+        border-color $sand
+        box-shadow 0 6px 18px rgba(51, 44, 40, 0.12)
+
+        .suggestion
+          a
+            color $textSecondary
+            .page-title
+              color $ink
+          &.focused
+            background-color $zebra
+            a
+              color $roseBrown
+              .page-title
+                color $roseBrown
+
+  // ---------- 滚动条（暖沙色细滚动条） ----------
+  ::-webkit-scrollbar
+    width 8px
+    height 8px
+  ::-webkit-scrollbar-thumb
+    background-color #D8C7AB
+    border-radius 4px
+  ::-webkit-scrollbar-thumb:hover
+    background-color #C9B492
+  ::-webkit-scrollbar-track
+    background-color transparent

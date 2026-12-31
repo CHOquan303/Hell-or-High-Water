@@ -98,24 +98,30 @@ $navbar-horizontal-padding = 1.5rem
 
 .navbar
   width 100vw
-  padding $navbar-vertical-padding $navbar-horizontal-padding
+  // 左侧留出侧栏开关按钮的位置（桌面端与移动端一致）
+  padding $navbar-vertical-padding $navbar-horizontal-padding $navbar-vertical-padding 4rem
   line-height $navbarHeight - 1.4rem
+  // 整条玫瑰色通栏
+  background-color $band
+  border-bottom none
   a, span, img
     display inline-block
   .logo
     height $navbarHeight - 1.4rem
-    min-width $navbarHeight - 1.4rem
+    width auto
+    min-width 0
     margin-right 0.8rem
     vertical-align top
+    object-fit contain
   .site-name
     font-size 1.3rem
-    font-weight 600
-    color $textColor
+    font-weight 700
+    color #FFFDF8
     position relative
   .links
     padding-left 1.5rem
     box-sizing border-box
-    background-color white
+    background-color transparent
     white-space nowrap
     font-size 0.9rem
     position absolute

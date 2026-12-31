@@ -127,9 +127,10 @@ export default {
   display inline-block
   a
     line-height 1.4rem
-    color inherit
+    color #FFFDF8
+    font-weight 700
     &:hover, &.router-link-active
-      color $accentColor
+      color #FFFDF8
   .nav-item
     position relative
     display inline-block
@@ -148,9 +149,9 @@ export default {
 @media (min-width: $MQMobile)
   .nav-links a
     &:hover, &.router-link-active
-      color $textColor
+      color #FFFDF8
   .nav-item > a:not(.external)
     &:hover, &.router-link-active
       margin-bottom -2px
-      border-bottom 2px solid lighten($accentColor, 8%)
+      border-bottom 2px solid rgba(255, 253, 248, 0.8)
 </style>

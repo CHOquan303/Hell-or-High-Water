@@ -64,28 +64,30 @@ export default {
 </script>
 
 <style lang="stylus">
-@require '../styles/wrapper.styl'
-
 .page-edit
-  @extend $wrapper
-  padding-top 1rem
-  padding-bottom 1rem
+  max-width none
+  margin 1.5rem 0 0
+  padding 1rem 0 0
+  border-top 1px solid $sand
   overflow auto
 
   .edit-link
     display inline-block
     a
-      color lighten($textColor, 25%)
+      color $roseBrown
+      font-weight 500
       margin-right 0.25rem
+      &:hover
+        color darken($roseBrown, 12%)
   .last-updated
     float right
     font-size 0.9em
     .prefix
       font-weight 500
-      color lighten($textColor, 25%)
+      color $textSecondary
     .time
       font-weight 400
-      color #767676
+      color $textSecondary
 
 @media (max-width: $MQMobile)
   .page-edit

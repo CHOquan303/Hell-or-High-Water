@@ -104,7 +104,7 @@ function flatten (items, res) {
   right 0
   bottom 0
   box-sizing border-box
-  border-left 0px solid #eaecef
+  border-left 0px solid $sand
   ul
     margin 0
   a
@@ -138,8 +138,10 @@ function flatten (items, res) {
   top: -1px;
   margin-left: 16px;
   width: 240px;
-  background: #fff;
-  border: 1px solid #eee;
+  background: $cream;
+  border: 1px solid $sand;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(51, 44, 40, 0.12);
   // -webkit-box-shadow: 0 1px 1px 0 rgba(0,0,0,0.1);
   // box-shadow: 0 1px 1px 0 rgba(0,0,0,0.1);
   // border-radius: 4px;
@@ -189,7 +191,7 @@ function flatten (items, res) {
   top 70px !important
   width 44px
   div.option-box:last-child
-    border-top 0px solid #eee
+    border-top 0px solid $sand
   div.option-box.on
     .toc-container
       display block
@@ -209,14 +211,14 @@ function flatten (items, res) {
     -webkit-box-pack center
     -ms-flex-pack center
     justify-content center
-    border-bottom 1px solid #eee
-    background-color #fff
+    border-bottom 1px solid $sand
+    background-color $cream
     height 60px
     cursor pointer
     .img
       margin-top 2px
     .show-txt
-      color gray
+      color $textSecondary
       margin-top 3px
       font-size 11px
   div.option-box-toc-over
@@ -233,14 +235,14 @@ function flatten (items, res) {
     -webkit-box-pack center
     -ms-flex-pack center
     justify-content center
-    border-bottom 1px solid #eee
-    background-color #fff
+    border-bottom 1px solid $sand
+    background-color $cream
     height 60px
     cursor pointer
     .img
       margin-top 2px
     .show-txt
-      color gray
+      color $textSecondary
       margin-top 3px
       font-size 11px
     .toc-container
@@ -261,22 +263,22 @@ function flatten (items, res) {
     -webkit-box-pack center
     -ms-flex-pack center
     justify-content center
-    border-bottom 1px solid #eee
-    background-color #fff
+    border-bottom 1px solid $sand
+    background-color $cream
     height 60px
     cursor pointer
     .img
       margin-top 2px
     .show-txt
-      color gray
+      color $textSecondary
       margin-top 3px
       font-size 11px
   div.option-box:hover
-    color white
-    background #eee
+    color $roseBrown
+    background $zebra
   div.option-box-toc-over:hover
-    color white
-    background #eee
+    color $roseBrown
+    background $zebra
   div.option-box-toc-over.on
     .toc-container
       display block
@@ -289,7 +291,7 @@ function flatten (items, res) {
   bottom 50px !important
   width 44px
   div.option-box:last-child
-    border-bottom 0px solid #eee
+    border-bottom 0px solid $sand
   div.option-box.on
     .sitemap-container
       display block
@@ -309,12 +311,12 @@ function flatten (items, res) {
     -webkit-box-pack center
     -ms-flex-pack center
     justify-content center
-    border-bottom 1px solid #eee
-    background-color #fff
+    border-bottom 1px solid $sand
+    background-color $cream
     //height 60px
     cursor pointer
     .show-txt
-      color gray
+      color $textSecondary
       margin-top 2px
       font-size 11px
       padding 4px 0
@@ -333,9 +335,9 @@ function flatten (items, res) {
   margin-left: 16px;
   padding: 0 10px;
   width: 850px;
-  background: #fff;
-  -webkit-box-shadow: 1px -2px 10px 7px rgba(0,0,0,0.08);
-  box-shadow: 1px -2px 10px 7px rgba(0,0,0,0.08);
+  background: $cream;
+  -webkit-box-shadow: 1px -2px 10px 7px rgba(51, 44, 40, 0.08);
+  box-shadow: 1px -2px 10px 7px rgba(51, 44, 40, 0.08);
   border-radius: 4px;
   left: unset;
   right: 100%;
@@ -346,9 +348,9 @@ function flatten (items, res) {
     font-size: 13px;
     text-align: center;
     padding: 3px 2px;
-    border-bottom: 1px solid #eaecef;
-    background: #42b983;
-    color: white;
+    border-bottom: 1px solid $sand;
+    background: $rose;
+    color: #FFFDF8;
     .sitemap-top-link
       color: white;
       font-size: 10px;

@@ -15,9 +15,18 @@
       @click="toggleSidebar(false)"
     />
 
+    <!-- 桌面端左边缘悬停感应区：鼠标移到这里自动滑出侧栏 -->
+    <div
+      v-if="shouldShowSidebar"
+      class="sidebar-hover-zone"
+      @mouseenter="onHoverZoneEnter"
+    />
+
     <Sidebar
       :items="sidebarItems"
       @toggle-sidebar="toggleSidebar"
+      @click.native="onSidebarClick"
+      @mouseleave.native="onSidebarLeave"
     >
       <template #top>
         <slot name="sidebar-top" />
@@ -76,7 +85,9 @@ export default {
 
   data () {
     return {
-      isSidebarOpen: false
+      isSidebarOpen: false,
+      // 'click' = 按钮/滑动手动打开（保持显示）；'hover' = 左边缘悬停打开（移开即收起）
+      sidebarOpenBy: null
     }
   },
 
@@ -146,14 +157,57 @@ export default {
   mounted () {
     // console.log(config,this.pageSidebarItems, 'config')
     this.$router.afterEach(() => {
-      this.isSidebarOpen = false
+      this.resetSidebar()
     })
+    window.addEventListener('keydown', this.onKeydown)
+  },
+
+  beforeDestroy () {
+    window.removeEventListener('keydown', this.onKeydown)
   },
 
   methods: {
-    toggleSidebar (to) {
-      this.isSidebarOpen = typeof to === 'boolean' ? to : !this.isSidebarOpen
+    toggleSidebar (to, by) {
+      const next = typeof to === 'boolean' ? to : !this.isSidebarOpen
+      this.isSidebarOpen = next
+      this.sidebarOpenBy = next ? (by || 'click') : null
       this.$emit('toggle-sidebar', this.isSidebarOpen)
+    },
+
+    resetSidebar () {
+      this.isSidebarOpen = false
+      this.sidebarOpenBy = null
+    },
+
+    isDesktop () {
+      return typeof window !== 'undefined'
+        && window.matchMedia('(min-width: 720px)').matches
+    },
+
+    // 鼠标移到左边缘感应区：桌面端自动滑出
+    onHoverZoneEnter () {
+      if (!this.isDesktop() || this.isSidebarOpen) return
+      this.toggleSidebar(true, 'hover')
+    },
+
+    // 悬停打开的侧栏，鼠标移出后自动收回；点击打开的保持显示
+    onSidebarLeave () {
+      if (this.isSidebarOpen && this.sidebarOpenBy === 'hover') {
+        this.resetSidebar()
+      }
+    },
+
+    onKeydown (e) {
+      if (e.key === 'Escape' && this.isSidebarOpen) {
+        this.toggleSidebar(false)
+      }
+    },
+
+    // 点击侧栏里的链接后自动收回（桌面端浮层侧栏）
+    onSidebarClick (e) {
+      if (e.target && e.target.closest && e.target.closest('a')) {
+        this.toggleSidebar(false)
+      }
     },
 
     // side swipe
@@ -178,3 +232,55 @@ export default {
   }
 }
 </script>
+
+<style lang="stylus">
+// 悬停感应区默认不显示，仅桌面端启用
+.sidebar-hover-zone
+  display none
+
+// 桌面端：左侧导航默认收起，正文占满整行；
+// 悬停左边缘或点击导航栏按钮后以浮层形式滑出，遮罩覆盖正文，不再挤压排版。
+@media (min-width: ($MQMobile + 1px))
+  .theme-container
+    .sidebar
+      transform translateX(-100%)
+      transition transform .25s ease, box-shadow .25s ease
+      box-shadow none
+    .page
+      padding-left 0
+
+    // 左边缘悬停感应区：贴着屏幕最左侧，鼠标移入即滑出侧栏
+    .sidebar-hover-zone
+      display block
+      position fixed
+      left 0
+      top $navbarHeight
+      bottom 0
+      width 14px
+      z-index 8
+
+      // 贴边的一点提示条，悬停时淡入，平时不影响阅读
+      &::after
+        content ''
+        position absolute
+        left 0
+        top 50%
+        width 4px
+        height 56px
+        margin-top -28px
+        border-radius 0 4px 4px 0
+        background-color rgba(162, 98, 107, 0.6)
+        opacity 0
+        transition opacity .2s ease
+        pointer-events none
+
+      &:hover::after
+        opacity 1
+
+    &.sidebar-open
+      .sidebar
+        transform translateX(0)
+        box-shadow 0 10px 30px rgba(51, 44, 40, 0.22)
+      .sidebar-mask
+        background-color rgba(51, 44, 40, 0.45)
+</style>

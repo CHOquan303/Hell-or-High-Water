@@ -43,29 +43,39 @@ export default {
 //  .footer-item a
 //    margin-right 0 !important
 .footer
-  padding 2rem 0
+  box-sizing border-box
+  width 100%
+  padding 1.5rem 0
   display flex
   justify-content center
-  background-color #f0f2f5
   flex-wrap wrap
+  // 与顶部导航同色的玫瑰通栏
+  background-color $band
+  color #FFFDF8
 .footer-item
   padding 0 1rem
 .footer-item a
     display inline-flex
     justify-content center
     align-items center
-    color #85858a
+    color #FFFDF8
+    font-weight 600
+    &:hover
+      color #FFFDF8
+      text-decoration underline
 
 .item-icon
   width 1.4rem
   height 1.4rem
   margin-right 0.4rem
 .copy-right
-    width 100vw
+    width 100%
     display flex
     justify-content center
-    margin-top 1rem
-    color #85858a
+    margin-top 0
+    color #FFFDF8
+    font-weight 600
+    letter-spacing 0.02em
 .copy-right .name
     margin-right 0.4rem
 </style>

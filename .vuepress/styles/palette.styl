@@ -1,0 +1,28 @@
+// ===== 滚水地狱 · 和纸手账风配色（全局 Stylus 变量） =====
+// 基础色板
+$beige = #EFE3CF          // 页面背景米色
+$cream = #FBF6EA          // 卡片 / 浮层奶油白
+$rose = #C28A93           // 玫瑰主色：仅色带与装饰线，不承载文字
+$band = #A96B69           // 顶部导航与底部版权栏色带
+$roseBrown = #A2626B      // 玫瑰褐：链接与强调
+$ink = #5C493C            // 正文深棕
+$textSecondary = #7A6852  // 次级文字陶褐
+$sand = #DFD0B5           // 边框暖沙
+$zebra = #EFE6D4          // 表格斑马纹
+$codeBgColor = #332C28    // 代码块暖黑
+$codeText = #E8DFD2       // 代码文字
+$tipColor = #2E7D74       // 茶青（tip）
+$warningColor = #9A6A1B   // 茶黄（warning）
+$dangerColor = #A13A44    // 烫红（danger）
+
+// 覆盖 VuePress 默认主题变量
+$accentColor = $roseBrown
+$textColor = $ink
+$borderColor = $sand
+$arrowBgColor = $rose
+$badgeTipColor = $tipColor
+$badgeWarningColor = $warningColor
+$badgeErrorColor = $dangerColor
+
+// 纸面噪点：SVG feTurbulence，baseFrequency 0.8，暖棕灰度、透明度约 0.05，160px 无缝平铺
+$paper-noise = "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIj48ZmlsdGVyIGlkPSJuIiB4PSIwIiB5PSIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iMC44IiBudW1PY3RhdmVzPSIyIiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+PGZlQ29sb3JNYXRyaXggdHlwZT0ibWF0cml4IiB2YWx1ZXM9IjAgMCAwIDAgMC4zNiAgMCAwIDAgMCAwLjI5ICAwIDAgMCAwIDAuMjQgIDAgMCAwIDAuMDUgMCIvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiBmaWx0ZXI9InVybCgjbikiLz48L3N2Zz4="
