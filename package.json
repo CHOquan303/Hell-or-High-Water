@@ -1,5 +1,5 @@
 {
-  "name": "codefather",
+  "name": "hell-or-high-water",
   "version": "1.0.0",
   "scripts": {
     "docs:dev": "vuepress dev .",

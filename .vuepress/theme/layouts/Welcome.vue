@@ -42,6 +42,9 @@ export default {
     color #FFFFF0
     border-bottom-color #FFFFFF
 
+  h1
+    text-align center
+
   p, li, span, td, th
     color #FFFFF0
 

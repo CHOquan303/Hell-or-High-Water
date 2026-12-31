@@ -1,8 +1,8 @@
-# Python 学习路线 by 程序员鱼皮
+# Python 学习路线 by CHO
 
-> 本文作者：[程序员鱼皮](https://yuyuanweb.feishu.cn/wiki/Abldw5WkjidySxkKxU2cQdAtnah)
+> 作者：CHO
 >
-> 本站地址：[https://codefather.cn](https://codefather.cn)
+> 本站地址：[https://github.com/CHOquan303/Hell-or-High-Water](https://github.com/CHOquan303/Hell-or-High-Water)
 
 
 
@@ -26,8 +26,6 @@
 5. 作为数据科学、人工智能的首选语言，踩到了时代的风口。
 
 于是乎，Python 被推向了神坛，甚至在 2021 年 10 月的编程语言排行榜中，Python 登上了第一位！
-
-![](https://qiniuyun.code-nav.cn/image-20211009115608685.png#id=RyD8M&originHeight=1076&originWidth=1908&originalType=binary&ratio=1&rotation=0&showTitle=false&status=done&style=none&title=)
 
 但就是这样一门 “永远的神” 的编程语言，却在网上被口口相传说：学了 Python 找不到工作！
 
@@ -67,9 +65,7 @@
 
 ## 学习路线大纲
 
-折叠了一部分，还是老长，**思维导图获取见文末** ：
-
-![](https://qiniuyun.code-nav.cn/img/%E9%B1%BC%E7%9A%AE%20-%20Python%20%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF.png#id=ZnuEV&originHeight=8214&originWidth=1960&originalType=binary&ratio=1&rotation=0&showTitle=false&status=done&style=none&title=)
+折叠了一部分，还是老长：
 
 ## 学习路线
 
@@ -321,7 +317,7 @@
 
 ### 算法（人工智能）
 
-> 鱼皮自己没怎么接触人工智能，结合网上很多大神的资料整理而成，也有一定参考意义。
+> 本文对人工智能领域接触不多，这部分内容结合网上很多大神的资料整理而成，仅供参考。
 
 
 - 数学基础 
@@ -385,7 +381,7 @@
 
 Python 能被广泛应用，很大程度上是因为其丰富的类库，就是他人提前写好并封装的代码。基本你要做什么东西都能找到对应的类库，直接看文档用就行了，大大提高开发效率！
 
-开源项目 `awesome-python-cn`（地址：https://github.com/jobbole/awesome-python-cn） 和 `awesome-python`（地址：https://github.com/vinta/awesome-python）已经帮大家整理了各方向的 Python 类库，数量非常多。鱼皮在此基础上筛选了一些相对优质的库，分享给大家。
+开源项目 `awesome-python-cn`（地址：https://github.com/jobbole/awesome-python-cn） 和 `awesome-python`（地址：https://github.com/vinta/awesome-python）已经帮大家整理了各方向的 Python 类库，数量非常多。本文在此基础上筛选了一些相对优质的库，分享给大家。
 
 ### 通用
 
@@ -578,7 +574,6 @@ Python 能被广泛应用，很大程度上是因为其丰富的类库，就是�
 - 小甲鱼 -《零基础入门学习Python》最新版：https://www.bilibili.com/video/av52080698（可惜，更新到一半就没了。。）
 - 【麻省理工学院-中文字幕版】Python 和计算机科学导论公开课：https://www.bilibili.com/video/BV1ty4y1x7xP（适合外语不错的同学课外看，感受国外教学氛围）
 - 阿里云 python 工程师学习：https://developer.aliyun.com/graph/python（有在线编程体验）
-- 鱼皮公众号【程序员鱼皮】后台回复 Python，也有一套视频课
 
 #### 其他
 
@@ -601,18 +596,17 @@ Python 能被广泛应用，很大程度上是因为其丰富的类库，就是�
 
 ### 书籍
 
-- ⭐《Python编程：从入门到实践》：[https://www.code-nav.cn/rd/?rid=cbddf0af6064484f002658102cdbba17](https://www.code-nav.cn/rd/?rid=cbddf0af6064484f002658102cdbba17)
-- 《python学习手册》：[https://www.code-nav.cn/rd/?rid=79550af260643c8e0ce47ab84633e200](https://www.code-nav.cn/rd/?rid=79550af260643c8e0ce47ab84633e200)
-- 《笨办法学Python3》：[https://www.code-nav.cn/rd/?rid=b00064a760643bb90cbba72836995fd5](https://www.code-nav.cn/rd/?rid=b00064a760643bb90cbba72836995fd5)
+- ⭐《Python编程：从入门到实践》
+- 《python学习手册》
+- 《笨办法学Python3》
 - 《Python编程快速上手》（第2版）：[https://book.douban.com/subject/35387685/](https://book.douban.com/subject/35387685/)
 - 《Python Cookbook 中文版》（第3版）：[https://book.douban.com/subject/26381341/](https://book.douban.com/subject/26381341/)
-- 《父与子的编程之旅》：[https://www.code-nav.cn/rd/?rid=8937eaa9615519680ed81c0e3165ee65](https://www.code-nav.cn/rd/?rid=8937eaa9615519680ed81c0e3165ee65)
-- ⭐《Python 深度学习》[https://www.code-nav.cn/rd/?rid=2d44d6c261624dd31224ed1b5841920c](https://www.code-nav.cn/rd/?rid=2d44d6c261624dd31224ed1b5841920c)
-- 《Python网络爬虫实战》第2版：[https://www.code-nav.cn/rd/?rid=b00064a7606440d40cbc2fca19192e4f](https://www.code-nav.cn/rd/?rid=b00064a7606440d40cbc2fca19192e4f)
+- 《父与子的编程之旅》
+- ⭐《Python 深度学习》
+- 《Python网络爬虫实战》第2版
 - 《Python数据科学手册》：[https://book.douban.com/subject/27667378/](https://book.douban.com/subject/27667378/)
 - 《利用Python进行数据分析》：[https://book.douban.com/subject/25779298/](https://book.douban.com/subject/25779298/)
-- 《轻量级Django》：[https://www.code-nav.cn/rd/?rid=28ee4e3e60641fd60d91fd2441418491](https://www.code-nav.cn/rd/?rid=28ee4e3e60641fd60d91fd2441418491)
-- ⭐ **编程导航 - 超多 Python 书籍直接免费下载** ：https://www.code-nav.cn/topic/Python（选择书籍标签）
+- 《轻量级Django》
 - Python Guide（英文）：[https://docs.python-guide.org/](https://docs.python-guide.org/)
 
 ### 文档

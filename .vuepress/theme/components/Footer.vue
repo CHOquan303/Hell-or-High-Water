@@ -7,10 +7,12 @@
             </a>
         </div>
         <div class="copy-right">
-           <span class="name">{{`${currentYear} 编程导航 &nbsp; |  &nbsp; `}} </span>
-            <a :href="government.href" target="_blank" rel="noreferrer" >
-              {{government.name}}
-            </a>
+           <span class="name">{{ currentYear }} {{ $site.title }}</span>
+            <template v-if="government && government.href">
+              <a :href="government.href" target="_blank" rel="noreferrer" >
+                {{government.name}}
+              </a>
+            </template>
         </div>
     </main>
 </template>
@@ -28,8 +30,8 @@ export default {
 
   props: ['sidebarItems'],
   mounted() {
-    this.footerList = this.$site.themeConfig.footer.friendLinks
-    this.government = this.$site.themeConfig.footer.copyright
+    this.footerList = this.$site.themeConfig.footer.friendLinks || []
+    this.government = this.$site.themeConfig.footer.copyright || {}
     this.currentYear =  new Date().getFullYear()
   }
 }
